@@ -1,0 +1,13 @@
+[project]
+name = "tlsexp-check"
+version = "0.1.0"
+description = "Certificate expiry checks for a host list, with a SQLite history store."
+authors = [{ name = "Felix Meijer" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+tlsexp = "tlsexp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
